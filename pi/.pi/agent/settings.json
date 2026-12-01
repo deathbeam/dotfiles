@@ -57,7 +57,7 @@
     ],
     "expensive": [
       "anthropic/claude-opus-5-5",
-      "inferhub/claude-opus-5.5"
+      "inferhub/zai/glm-5.4"
     ],
     "creative-writer": [
       "inferhub/kimi-k3.1-pro"
