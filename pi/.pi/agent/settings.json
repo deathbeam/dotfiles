@@ -73,7 +73,7 @@
   },
   "images": {
     "vision": "combo/cheap",
-    "generate": "inferhub/gemini-3.1-flash-image"
+    "generate": "inferhub/gpt-image-2-codex"
   },
   "context": {
     "compaction": "combo/cheap:high"
