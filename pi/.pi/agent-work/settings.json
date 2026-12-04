@@ -2,13 +2,12 @@
   "defaultModel": "claude-opus-5.5",
   "defaultProvider": "github-copilot",
   "enableInstallTelemetry": false,
-  "lastChangelogVersion": "1.5.0",
+  "lastChangelogVersion": "1.8.0",
   "defaultThinkingLevel": "high",
   "steeringMode": "all",
   "followUpMode": "all",
   "defaultProjectTrust": "always",
   "theme": "system",
-  "quietStartup": true,
   "outputPad": 1,
   "editorPaddingX": 1,
   "tuiMode": "fullscreen",
@@ -52,5 +51,8 @@
   },
   "context": {
     "compaction": "github-copilot/claude-haiku-5.5:high"
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.0"
   }
 }
