@@ -31,6 +31,7 @@
     "npm:@gotgenes/pi-anthropic-auth",
     "npm:@deathbeam/pi-inferhub",
     "npm:@deathbeam/pi-opencode",
+    "npm:@deathbeam/pi-mistral",
     "npm:@deathbeam/pi-combos",
     "npm:@deathbeam/pi-keenable",
     "npm:@deathbeam/pi-archive",
