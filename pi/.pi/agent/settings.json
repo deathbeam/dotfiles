@@ -38,9 +38,9 @@
     "npm:@deathbeam/pi-delegate",
     "npm:@deathbeam/pi-hashline",
     "npm:@deathbeam/pi-context",
-    "npm:@deathbeam/pi-images",
+    "npm:@deathbeam/pi-media",
     "npm:@deathbeam/pi-usage",
-    "npm:@deathbeam/pi-plan"
+    "npm:@deathbeam/pi-plan",
   ],
   "enabledModels": [
     "combo/cheap",
@@ -71,9 +71,10 @@
       "creative-writer": "combo/creative-writer:high"
     }
   },
-  "images": {
+  "media": {
     "vision": "combo/cheap",
-    "generate": "inferhub/gpt-image-2-codex"
+    "generateImage": "inferhub/cx/gpt-image-2-codex",
+    "generateSpeech": "mistral/voxtral-mini-tts-3-0"
   },
   "context": {
     "compaction": "combo/cheap:high"

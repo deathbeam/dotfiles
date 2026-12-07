@@ -31,7 +31,7 @@
     "npm:@deathbeam/pi-delegate",
     "npm:@deathbeam/pi-hashline",
     "npm:@deathbeam/pi-context",
-    "npm:@deathbeam/pi-images",
+    "npm:@deathbeam/pi-media",
     "npm:@deathbeam/pi-usage",
     "npm:@deathbeam/pi-plan"
   ],
