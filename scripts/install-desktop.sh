@@ -13,7 +13,7 @@ packages=(
     gpu-screen-recorder
     dunst
     cava
-    zathura zathura-pdf-mupdf libreoffice-fresh gimp krita kdenlive # viewers and editors
+    zathura zathura-pdf-mupdf libreoffice-fresh gimp krita kdenlive dragon-drop # viewers and editors
     # qutebrowser python-adblock python-readability-lxml # browser
     brave-bin # browser
     mpv yt-dlp # video player and downloader
