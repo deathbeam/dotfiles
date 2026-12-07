@@ -40,7 +40,7 @@
     "npm:@deathbeam/pi-context",
     "npm:@deathbeam/pi-media",
     "npm:@deathbeam/pi-usage",
-    "npm:@deathbeam/pi-plan",
+    "npm:@deathbeam/pi-plan"
   ],
   "enabledModels": [
     "combo/cheap",
