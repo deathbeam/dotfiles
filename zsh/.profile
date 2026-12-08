@@ -60,6 +60,10 @@ export _MOTIF_WM_HINTS=1
 export MSBUILDDISABLENODEREUSE=1     # nodes exit after each build
 export DOTNET_CLI_USE_MSBUILD_SERVER=false  # no long-lived build server
 
+# pass: user extensions live in ~/.local/share/password-store/extensions (overrides pass's default ~/.password-store/.extensions)
+export PASSWORD_STORE_ENABLE_EXTENSIONS=true
+export PASSWORD_STORE_EXTENSIONS_DIR="$HOME/.local/share/password-store/extensions"
+
 # Set scaling
 export QT_AUTO_SCREEN_SCALE_FACTOR=0
 export QT_ENABLE_HIGHDPI_SCALING=1

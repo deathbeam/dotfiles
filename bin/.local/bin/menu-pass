@@ -10,7 +10,9 @@ password=$(printf '%s\n' "${password_files[@]}" | fzfmenu "$@")
 
 [[ -n $password ]] || exit 1
 
-if [[ "$password" == OTP/* ]]; then
+if [[ "$password" == OTP/Steam/* ]]; then
+    exec pass steam -c "$password"
+elif [[ "$password" == OTP/* ]]; then
     exec pass otp -c "$password"
 else
     exec pass show -c "$password"
