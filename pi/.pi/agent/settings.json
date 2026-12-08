@@ -53,11 +53,11 @@
       "opencode-go/deepseek-v4.1-flash"
     ],
     "balanced": [
-      "inferhub/zai/glm-5.4"
+      "inferhub/glm-5.4"
     ],
     "expensive": [
       "anthropic/claude-opus-5-5",
-      "inferhub/zai/glm-5.4"
+      "inferhub/glm-5.4"
     ],
     "creative-writer": [
       "mistral/mistral-large-4"
