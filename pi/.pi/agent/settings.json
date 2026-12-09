@@ -1,5 +1,5 @@
 {
-  "defaultModel": "balanced",
+  "defaultModel": "orchestration",
   "defaultProvider": "combo",
   "enableInstallTelemetry": false,
   "lastChangelogVersion": "1.8.0",
@@ -45,7 +45,9 @@
   "enabledModels": [
     "combo/cheap",
     "combo/balanced",
-    "combo/expensive"
+    "combo/strong",
+    "combo/orchestration",
+    "combo/writing"
   ],
   "combos": {
     "cheap": [
@@ -55,20 +57,23 @@
     "balanced": [
       "inferhub/glm-5.4"
     ],
-    "expensive": [
+    "strong": [
+      "inferhub/kimi-k3.1-pro"
+    ],
+    "orchestration": [
       "anthropic/claude-opus-5-5",
       "inferhub/glm-5.4"
     ],
-    "creative-writer": [
-      "mistral/mistral-large-4"
+    "writing": [
+      "inferhub/kimi-k3.1-pro"
     ]
   },
   "delegate": {
     "models": {
       "cheap": "combo/cheap:low",
       "balanced": "combo/cheap:high",
-      "strong": "combo/balanced:high",
-      "creative-writer": "combo/creative-writer:high"
+      "strong": "combo/strong:high",
+      "creative-writer": "combo/writing:high"
     }
   },
   "media": {
