@@ -73,7 +73,7 @@
   "delegate": {
     "models": {
       "cheap": "combo/cheap:low",
-      "balanced": "combo/cheap:high",
+      "balanced": "combo/cheap:max",
       "strong": "combo/strong:high",
       "creative-writer": "combo/writing:high"
     }
