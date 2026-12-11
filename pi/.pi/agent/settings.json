@@ -52,6 +52,7 @@
   ],
   "combos": {
     "cheap": [
+      "opencode-go/muse-ember-1.1-free",
       "mistral/deepseek-v4-1-flash-1017",
       "opencode-go/deepseek-v4.1-flash"
     ],
