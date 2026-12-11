@@ -2,7 +2,7 @@
   "defaultModel": "orchestration",
   "defaultProvider": "combo",
   "enableInstallTelemetry": false,
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.9.1",
   "defaultThinkingLevel": "high",
   "steeringMode": "all",
   "followUpMode": "all",
@@ -25,6 +25,7 @@
     "-builtin:tool-search",
     "-builtin:llama.cpp"
   ],
+  "radiusIntroShown": true,
   "packages": [
     "npm:pi-context-view",
     "npm:@dietrichgebert/ponytail",
@@ -85,7 +86,7 @@
     "compaction": "combo/cheap:high"
   },
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.1",
-    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.7.0"
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.9.0"
   }
 }

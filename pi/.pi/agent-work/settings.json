@@ -22,6 +22,7 @@
     "-builtin:tool-search",
     "-builtin:llama.cpp"
   ],
+  "radiusIntroShown": true,
   "packages": [
     "npm:pi-context-view",
     "npm:@dietrichgebert/ponytail",
