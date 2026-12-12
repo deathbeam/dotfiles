@@ -1,63 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "codebase-design": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/codebase-design/SKILL.md",
-      "skillFolderHash": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
-      "installedAt": "2026-06-19T13:48:26.217Z",
-      "updatedAt": "2026-10-29T17:17:55.816Z"
-    },
-    "diagnosing-bugs": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
-      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
-      "installedAt": "2026-06-19T13:48:26.218Z",
-      "updatedAt": "2026-10-07T20:51:11.308Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-06-19T13:48:56.569Z",
-      "updatedAt": "2026-08-07T01:02:10.680Z"
-    },
-    "writing-for-agents": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
-      "installedAt": "2026-08-07T01:00:19.589Z",
-      "updatedAt": "2026-08-27T19:38:12.557Z"
-    },
-    "unslop": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "skillPath": "pstack/skills/unslop/SKILL.md",
-      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
-      "installedAt": "2026-09-26T18:05:02.887Z",
-      "updatedAt": "2026-11-17T01:14:56.209Z",
-      "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae"
-    },
-    "technical-writing": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "skillPath": "pstack/skills/technical-writing/SKILL.md",
-      "skillFolderHash": "545f2339fc1812c1b8343dec8937054a0dc29155",
-      "installedAt": "2026-09-26T18:09:46.182Z",
-      "updatedAt": "2026-11-17T01:14:56.302Z",
-      "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -67,12 +8,73 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
     "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "codebase-design": {
+      "installedAt": "2026-06-19T13:48:26.217Z",
+      "skillFolderHash": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T17:17:55.816Z"
+    },
+    "diagnosing-bugs": {
+      "installedAt": "2026-06-19T13:48:26.218Z",
+      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-07T20:51:11.308Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-06-19T13:48:56.569Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-08-07T01:02:10.680Z"
+    },
+    "technical-writing": {
+      "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae",
+      "installedAt": "2026-09-26T18:09:46.182Z",
+      "skillFolderHash": "545f2339fc1812c1b8343dec8937054a0dc29155",
+      "skillPath": "pstack/skills/technical-writing/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-11-17T01:14:56.302Z"
+    },
+    "unslop": {
+      "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae",
+      "installedAt": "2026-09-26T18:05:02.887Z",
+      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
+      "skillPath": "pstack/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-11-17T01:14:56.209Z"
+    },
+    "writing-for-agents": {
+      "installedAt": "2026-08-07T01:00:19.589Z",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-08-27T19:38:12.557Z"
+    }
+  },
+  "version": 3
 }
