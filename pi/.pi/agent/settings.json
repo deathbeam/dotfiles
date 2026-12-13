@@ -60,7 +60,8 @@
       "inferhub/glm-5.4"
     ],
     "strong": [
-      "inferhub/kimi-k3.1-pro"
+      "mistral/deepseek-v4-1-flash-1017",
+      "opencode-go/deepseek-v4.1-flash"
     ],
     "orchestration": [
       "anthropic/claude-opus-5-5",
@@ -74,7 +75,7 @@
     "models": {
       "cheap": "combo/cheap:low",
       "balanced": "combo/cheap:max",
-      "strong": "combo/strong:high",
+      "strong": "combo/strong:max",
       "creative-writer": "combo/writing:high"
     }
   },
