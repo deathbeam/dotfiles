@@ -2,7 +2,7 @@
   "defaultModel": "orchestration",
   "defaultProvider": "combo",
   "enableInstallTelemetry": false,
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "defaultThinkingLevel": "high",
   "steeringMode": "all",
   "followUpMode": "all",
@@ -53,15 +53,15 @@
   "combos": {
     "cheap": [
       "opencode-go/muse-ember-1.1-free",
-      "mistral/deepseek-v4-1-flash-1017",
-      "opencode-go/deepseek-v4.1-flash"
+      "opencode-go/deepseek-v4.1-flash",
+      "mistral/deepseek-v4-1-flash-1017"
     ],
     "balanced": [
       "inferhub/glm-5.4"
     ],
     "strong": [
-      "mistral/deepseek-v4-1-flash-1017",
-      "opencode-go/deepseek-v4.1-flash"
+      "opencode-go/deepseek-v4.1-flash",
+      "mistral/deepseek-v4-1-flash-1017"
     ],
     "orchestration": [
       "anthropic/claude-opus-5-5",
