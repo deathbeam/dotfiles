@@ -32,6 +32,7 @@ bwrap_args=(
 
     --proc /proc
     --dev /dev
+    --dev-bind /dev/null /dev/console
     --tmpfs /tmp
 
     --unshare-all
