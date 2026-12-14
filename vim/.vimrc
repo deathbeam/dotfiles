@@ -164,6 +164,9 @@ endif
 " Auto comments are annoying, disable them
 autocmd VimRc FileType * set formatoptions-=cro
 
+" Show preview of sub etc in preview window
+set inccommand=split
+
 " Very magic
 vnoremap / <Esc>/\%V
 "nnoremap / /\v
