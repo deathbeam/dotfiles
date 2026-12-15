@@ -38,13 +38,14 @@
       "updatedAt": "2026-10-07T20:51:11.308Z"
     },
     "find-skills": {
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
       "installedAt": "2026-06-19T13:48:56.569Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-08-07T01:02:10.680Z"
+      "updatedAt": "2026-12-15T07:42:14.123Z"
     },
     "technical-writing": {
       "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae",
