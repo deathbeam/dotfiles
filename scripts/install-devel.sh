@@ -4,13 +4,13 @@ packages=(
     jdk25-openjdk openjdk25-doc openjdk25-src
     jdk-openjdk openjdk-doc openjdk-src maven
     python-pip python-dbus python-opengl python-virtualenv python-poetry
-    dotnet-sdk aspnet-runtime
-    rust cargo
+    dotnet-sdk dotnet-sdk-9.0 aspnet-runtime
+    rustup
     lua51 luarocks stylua
+    go
     zig
     jq yq jnv # json/yaml processors
-    quicktype # json converter to types
-    github-cli
+    github-cli git-lfs
     rtk-bin
     docker docker-buildx docker-compose bubblewrap lazydocker # container and isolation
     azure-cli kubectl k9s azure-kubelogin temporal-cli
@@ -18,7 +18,7 @@ packages=(
 install_pkgs "${packages[@]}"
 
 packages=(
-    '@mariozechner/pi-coding-agent'
+    '@earendil-works/pi-coding-agent'
 )
 
 install_npm_pkgs "${packages[@]}"

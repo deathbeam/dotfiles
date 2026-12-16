@@ -13,10 +13,10 @@ packages=(
     gpu-screen-recorder
     dunst
     cava
-    zathura zathura-pdf-mupdf libreoffice-fresh gimp krita kdenlive # viewers and editors
+    zathura zathura-pdf-mupdf libreoffice-fresh gimp kdenlive aseprite # viewers and editors
     brave-bin # browser
     mpv yt-dlp # video player and downloader
-    gamescope gamemode steam steamguard-cli millenium proton-ge-custom-bin steamtinkerlaunch-git leshade-bin wine winetricks umu-launcher lutris # gaming
+    gamescope gamemode steam steamguard-cli proton-ge-custom-bin steamtinkerlaunch-git steamcmd wine winetricks umu-launcher lutris # gaming
     stremio-enhanced-bin limusic-bin # media streaming
     vesktop-bin # discord
     calibre # ebook management

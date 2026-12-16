@@ -50,7 +50,7 @@ install_pipx_pkgs() {
   fi
   for pkg in "$@"; do
     # ponytail: venv-dir check assumes app name == package name; `pipx install --name` case unsupported
-    if ! [ -d "$HOME/.local/pipx/venvs/$pkg" ]; then
+    if ! [ -d "$HOME/.local/share/pipx/venvs/$pkg" ]; then
       pipx install "$pkg"
     fi
   done

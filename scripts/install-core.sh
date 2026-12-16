@@ -9,9 +9,9 @@ packages=(
     dosfstools fuse2 gdu # filesystem tools
     stoken openvpn vpn-slice openconnect tinyproxy mitmproxy # VPN/proxy tools
     stow zsh starship tmux # shell tools
-    ripgrep mlocate man-db tldr fzf ast-grep # man/search tools
-    net-tools systemd-resolvconf iw sshpass wget socat traceroute aria2c # network tools/downloaders
-    bc unzip p7zip # archive tools
+    ripgrep plocate man-db tldr fzf ast-grep # man/search tools
+    net-tools systemd-resolvconf iw sshpass wget socat traceroute rclone # network tools/downloaders
+    bc unzip 7zip rar # archive tools
     rate-mirrors pacman-contrib arch-update # arch tools
     libqalculate # qalc
     pass pass-otp # password manager
@@ -19,11 +19,10 @@ packages=(
     keyd # keyboard remapping daemon
     syncthing # file synchronization
     tree-sitter-git tree-sitter-cli-git neovim-nightly-bin fswatch ctags less bat lynx # neovim/text stuff
-    asciinema asciinema-agg-bin # terminal recording
+    asciinema # terminal recording
     btop # system monitor
     glow mermaid-ascii-git # markdown viewer
     fastfetch # system information
-    witr-bin # why is this running
     cloudflare-warp-bin # cloudflare warp client
 )
 install_pkgs "${packages[@]}"
