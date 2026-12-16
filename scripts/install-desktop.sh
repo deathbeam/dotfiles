@@ -7,14 +7,13 @@ packages=(
     gcr
     fonts-meta-base terminus-font terminus-font-ttf ttf-terminus-nerd
     udiskie
-    imagemagick imv swayimg
+    imagemagick imv swayimg dragon-drop
     gammastep geoclue
     jamesdsp
     gpu-screen-recorder
     dunst
     cava
-    zathura zathura-pdf-mupdf libreoffice-fresh gimp krita kdenlive dragon-drop # viewers and editors
-    # qutebrowser python-adblock python-readability-lxml # browser
+    zathura zathura-pdf-mupdf libreoffice-fresh gimp krita kdenlive # viewers and editors
     brave-bin # browser
     mpv yt-dlp # video player and downloader
     gamescope gamemode steam steamguard-cli millenium proton-ge-custom-bin steamtinkerlaunch-git leshade-bin wine winetricks umu-launcher lutris # gaming

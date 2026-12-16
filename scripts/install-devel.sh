@@ -18,8 +18,7 @@ packages=(
 install_pkgs "${packages[@]}"
 
 packages=(
-    '@mariozechner/pi-coding-agent',
-    '@fission-ai/openspec@latest'
+    '@mariozechner/pi-coding-agent'
 )
 
 install_npm_pkgs "${packages[@]}"
