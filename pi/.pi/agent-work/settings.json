@@ -38,7 +38,8 @@
     "npm:@deathbeam/pi-media",
     "npm:@deathbeam/pi-usage",
     "npm:@deathbeam/pi-plan",
-    "npm:@deathbeam/pi-retry"
+    "npm:@deathbeam/pi-retry",
+    "npm:@deathbeam/pi-review"
   ],
   "enabledModels": [
     "github-copilot/claude-haiku-5.5",

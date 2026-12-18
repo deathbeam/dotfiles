@@ -45,7 +45,8 @@
     "npm:@deathbeam/pi-media",
     "npm:@deathbeam/pi-usage",
     "npm:@deathbeam/pi-plan",
-    "npm:@deathbeam/pi-retry"
+    "npm:@deathbeam/pi-retry",
+    "npm:@deathbeam/pi-review"
   ],
   "enabledModels": [
     "combo/cheap",
