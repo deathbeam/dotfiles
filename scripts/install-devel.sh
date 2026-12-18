@@ -30,6 +30,7 @@ install_python_pkgs "${packages[@]}"
 
 packages=(
     cargo-update
+    tuicr
 )
 install_cargo_pkgs "${packages[@]}"
 

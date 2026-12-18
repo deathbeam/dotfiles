@@ -1,0 +1,16 @@
+# Solarized Dark, minimal UI.
+theme = "solarized-dark"
+minimal_ui = true
+wrap = true
+transparent_background = true
+word_diff = true
+
+# Collapse single-child directory chains in the file tree.
+compact_folders = true
+# r/R jump to the next unreviewed file/hunk after marking.
+advance_on_reviewed = true
+# Keep a few lines of context visible above/below the cursor.
+scroll_offset = 4
+# Bare q quits; skip the startup update check for faster launch.
+q_quits = true
+no_update_check = true

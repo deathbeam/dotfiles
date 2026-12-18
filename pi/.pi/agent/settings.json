@@ -49,7 +49,6 @@
   ],
   "enabledModels": [
     "combo/cheap",
-    "combo/balanced",
     "combo/strong",
     "combo/orchestration",
     "combo/writing"
@@ -57,10 +56,7 @@
   "combos": {
     "cheap": [
       "opencode-go/deepseek-v4.1-flash",
-      "mistral/deepseek-v4-1-flash-1017"
-    ],
-    "balanced": [
-      "inferhub/glm-5.4"
+      "mistral/mistral-5-flash"
     ],
     "strong": [
       "opencode-go/deepseek-v4.1-flash"

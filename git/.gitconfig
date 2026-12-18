@@ -27,7 +27,7 @@
     colorMovedWS = allow-indentation-change
     mnemonicPrefix = true
 
-    tool = nvim_difftool
+    tool = nvimdiff
     submodule = diff
 
 [diff "bin"]
@@ -36,12 +36,6 @@
 [difftool]
     prompt = true
     trustExitCode = true
-
-[difftool "nvim_difftool"]
-    cmd = nvim -c \"packadd nvim.difftool\" -d \"$LOCAL\" \"$REMOTE\"
-
-[difftool "nvim_unified"]
-    cmd = nvim -c \"packadd nvim.difftool\" -c \"lua require('difftool').open(vim.v.argf[1], vim.v.argf[2], { layout = 'unified' })\" -c \"%argdelete\" \"$LOCAL\" \"$REMOTE\"
 
 [merge]
     log = true
@@ -74,11 +68,10 @@
     enabled = true
     autoupdate = true
 
-# [credential]
-# helper = store
 [credential "https://github.com"]
 	helper =
-	helper = !/usr/bin/gh auth git-credential
+    helper = !/usr/bin/gh auth git-credential
+
 [credential "https://gist.github.com"]
 	helper =
 	helper = !/usr/bin/gh auth git-credential
@@ -93,7 +86,8 @@
     process = git-lfs filter-process
 
 [alias]
-    review = "!f() { git fetch origin && base=$(git rev-parse --abbrev-ref origin/HEAD 2>/dev/null || (git rev-parse --verify origin/main >/dev/null 2>&1 && echo origin/main) || (git rev-parse --verify origin/master >/dev/null 2>&1 && echo origin/master)) && [ -n \"$base\" ] && git difftool -d $base...HEAD || echo 'error: could not determine default branch'; }; f"
+# tuicr review TUI: `git tui`, `git tui -w`, `git tui -r main..HEAD`, `git tui pr 123`
+    tui = "!tuicr"
     addw = "!f() { git diff -U0 -w --no-color \"$@\" | git apply --cached --ignore-whitespace --unidiff-zero; }; f"
 # Worktree stuff
     wt = worktree
