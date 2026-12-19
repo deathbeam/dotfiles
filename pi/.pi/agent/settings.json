@@ -28,7 +28,6 @@
     "-builtin:tool-search",
     "-builtin:llama.cpp"
   ],
-  "radiusIntroShown": true,
   "packages": [
     "npm:pi-context-view",
     "npm:@dietrichgebert/ponytail",
@@ -50,7 +49,6 @@
   ],
   "enabledModels": [
     "combo/cheap",
-    "combo/strong",
     "combo/orchestration",
     "combo/writing"
   ],
@@ -59,12 +57,9 @@
       "opencode-go/deepseek-v4.1-flash",
       "mistral/mistral-5-flash"
     ],
-    "strong": [
-      "opencode-go/deepseek-v4.1-flash"
-    ],
     "orchestration": [
       "anthropic/claude-opus-5-5",
-      "inferhub/glm-5.4"
+      "inferhub/gpt-6.3-astra"
     ],
     "writing": [
       "inferhub/kimi-k3.1-pro"
@@ -85,6 +80,11 @@
   },
   "context": {
     "compaction": "combo/cheap:high"
+  },
+  "compaction": {
+    "modelOverrides": {
+      "combo/cheap": { "reserveTokens": 500000 }
+    }
   },
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
