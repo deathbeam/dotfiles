@@ -366,6 +366,8 @@
 | alias | `pauu` | `yay -Syu --noconfirm`
 | alias | `pis` | `sandbox pi`
 | alias | `pisc` | `pis --continue`
+| alias | `pisp` | `sandbox --pick pi`
+| alias | `pispc` | `pisp --continue`
 | alias | `pisr` | `pis --resume`
 | alias | `piw` | `PI_CODING_AGENT_DIR=~/.pi/agent-work sandbox pi`
 | alias | `piwc` | `piw --continue`

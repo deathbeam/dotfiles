@@ -83,7 +83,9 @@
   },
   "compaction": {
     "modelOverrides": {
-      "combo/cheap": { "reserveTokens": 500000 }
+      "combo/cheap": {
+        "reserveTokens": 500000
+      }
     }
   },
   "extensionChangelogVersions": {
