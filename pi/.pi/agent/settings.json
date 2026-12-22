@@ -30,7 +30,6 @@
   ],
   "packages": [
     "npm:pi-context-view",
-    "npm:@dietrichgebert/ponytail",
     "npm:@gotgenes/pi-anthropic-auth",
     "npm:@deathbeam/pi-inferhub",
     "npm:@deathbeam/pi-opencode",
@@ -58,7 +57,7 @@
       "mistral/mistral-5-flash"
     ],
     "orchestration": [
-      "anthropic/claude-opus-5-5",
+      "anthropic/claude-opus-5-6",
       "inferhub/gpt-6.3-astra"
     ],
     "writing": [

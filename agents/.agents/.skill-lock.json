@@ -11,13 +11,16 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
-    "zed"
+    "zed",
+    "zencoder"
   ],
+  "lastSelectedScope": "global",
   "skills": {
     "codebase-design": {
       "installedAt": "2026-06-19T13:48:26.217Z",
@@ -38,14 +41,84 @@
       "updatedAt": "2026-10-07T20:51:11.308Z"
     },
     "find-skills": {
-      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+      "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
       "installedAt": "2026-06-19T13:48:56.569Z",
-      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "skillFolderHash": "6cb366873ddff7901347c9518a34e9c0a828eaa0",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-12-15T07:42:14.123Z"
+      "updatedAt": "2026-12-22T23:35:51.741Z"
+    },
+    "ponytail": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-audit": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
+      "skillPath": "skills/ponytail-audit/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-debt": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "16c3b7953629510afa8f061f0fefa61a104e3020",
+      "skillPath": "skills/ponytail-debt/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-gain": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "c41e9e90173ddc6844c0bc44a89ba739534e06b0",
+      "skillPath": "skills/ponytail-gain/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-help": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "ff3eb4f3801c77b95f8f1eae84a4978f5b97c3b7",
+      "skillPath": "skills/ponytail-help/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-review": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
+      "skillPath": "skills/ponytail-review/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
+    },
+    "ponytail-task-to-pr": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "installedAt": "2026-12-22T23:34:26.178Z",
+      "skillFolderHash": "3732319833221b767c77457ac3eaa80b8705013f",
+      "skillPath": "skills/ponytail-task-to-pr/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-22T23:34:26.178Z"
     },
     "technical-writing": {
       "commit": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae",

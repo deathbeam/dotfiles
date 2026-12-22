@@ -28,7 +28,6 @@
   "radiusIntroShown": true,
   "packages": [
     "npm:pi-context-view",
-    "npm:@dietrichgebert/ponytail",
     "npm:@deathbeam/pi-combos",
     "npm:@deathbeam/pi-keenable",
     "npm:@deathbeam/pi-archive",

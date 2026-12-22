@@ -1,0 +1,15 @@
+{
+  "combos": {
+    "cheap": [
+      "opencode-go/deepseek-v4.1-flash",
+      "mistral/mistral-5-flash"
+    ],
+    "strong": [
+      "anthropic/claude-opus-5-6",
+      "inferhub/gpt-6.3-astra"
+    ]
+  },
+  "compaction": {
+    "model": "combo/cheap:high"
+  }
+}
