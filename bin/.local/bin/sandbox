@@ -27,6 +27,7 @@ bwrap_args=(
     # Tool state: visible and writable, writes persist
     --bind-try "$HOME/.pi" "$HOME/.pi"
     --bind-try "$HOME/.local/share/rtk" "$HOME/.local/share/rtk"
+    --bind-try "$HOME/.local/state/slopq" "$HOME/.local/state/slopq"
 
     # Project: everything visible and writable, writes persist
     --bind "$HERE" "$HERE"
@@ -71,6 +72,7 @@ while [[ ${1:-} == --bind || ${1:-} == --pick ]]; do
         )
     fi
 done
+
 # Tells the agent which extra dirs it can write to
 bwrap_args+=(--setenv SANDBOX_BINDS "${extra_dirs[*]}")
 
