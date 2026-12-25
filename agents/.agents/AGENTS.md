@@ -31,13 +31,13 @@ Never cut: validation at trust boundaries, error handling that prevents data los
 
 # Sandbox
 
-You always run inside the bwrap sandbox from `~/.local/bin/sandbox`. It has network access and these limits:
+Your bash commands run inside the bwrap sandbox from `~/.local/bin/sandbox`. It has network access and these limits:
 
-- Only the project directory and `~/.pi` persist. Other writes under `$HOME`, such as global installs and config edits, succeed and then vanish when the session ends.
-- The project's own `.git` is read-only, so every git command that writes to it fails, including `add`, `commit`, `stash`, `restore` and `checkout`. Undo your own edits by editing the files back. Git clones inside the project, such as `.pi/worktrees/<id>`, have a writable `.git`, so all git commands work there.
-- Directories listed in `$SANDBOX_BINDS` persist and work like the project. For any other repository, ask the user to restart pi with `sandbox --bind <dir>`.
+- Only writes to the project directory, unless your role is read-only, and to `/tmp` persist. Other writes under `$HOME`, such as global installs and config edits, succeed and then vanish when the command ends.
+- The project's own `.git` is read-only, so every git command that writes to it fails, including `add`, `commit`, `stash`, `restore` and `checkout`. Undo your own edits by editing the files back. Git clones inside a writable project have a writable `.git`, so all git commands work there.
+- To edit another repository, use a worker with its `cwd` there. Only paths under `~/git` and `~/git-work` are allowed. Agents cannot edit `~/git/dotfiles`, so give the user a patch in `/tmp` instead.
 - `~/.ssh` and `~/.gnupg` are empty, so `ssh`, `gpg` and `pass` fail.
-- `/run`, `/var` and `/opt` do not exist and `/tmp` is a fresh tmpfs. Wayland, X11, D-Bus, systemd and docker are unreachable, even though `DISPLAY` and `DBUS_SESSION_BUS_ADDRESS` are set.
+- `/run`, `/var` and `/opt` do not exist. `/tmp` is the host's, so leave files there that you did not create. Wayland, D-Bus, systemd and docker are unreachable, even though `DBUS_SESSION_BUS_ADDRESS` is set.
 - User namespaces are disabled, so nested sandboxes like bwrap or podman fail and Chromium needs `--no-sandbox`. The error says ENOSPC or "No space left on device"; disk space is fine.
 
 When a limit blocks a step, finish the rest and give the user the exact command to run on the host.

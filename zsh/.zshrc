@@ -85,18 +85,26 @@ function vpaste {
   fi
 }
 
-# Why is this running
-alias why='witr'
-
 # Pi
 alias pis='sandbox pi'
 alias pisc='pis --continue'
 alias pisr='pis --resume'
-alias pisp='sandbox --pick pi'
-alias pispc='pisp --continue'
 alias piw='PI_CODING_AGENT_DIR=~/.pi/agent-work sandbox pi'
 alias piwc='piw --continue'
 alias piwr='piw --resume'
+
+# slopq
+alias sqa='slopq attach'
+function sqn {
+  id=$(slopq new --agent orchestrator) || return
+  [ $# -eq 0 ] || slopq send "$id" "$*" >/dev/null || return
+  slopq attach "$id"
+}
+function sqp {
+  slopq ls --active --cwd . | fzf --height='~40%' --layout='reverse-list' \
+    --bind 'enter:become(slopq attach {1})' \
+    --bind 'ctrl-r:become(tuicr -w --stdout | slopq send {1})'
+}
 
 # Arch aliases
 # Show unnecessary packages

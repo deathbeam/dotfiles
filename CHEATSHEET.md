@@ -366,20 +366,18 @@
 | alias | `pauu` | `yay -Syu --noconfirm`
 | alias | `pis` | `sandbox pi`
 | alias | `pisc` | `pis --continue`
-| alias | `pisp` | `sandbox --pick pi`
-| alias | `pispc` | `pisp --continue`
 | alias | `pisr` | `pis --resume`
 | alias | `piw` | `PI_CODING_AGENT_DIR=~/.pi/agent-work sandbox pi`
 | alias | `piwc` | `piw --continue`
 | alias | `piwr` | `piw --resume`
 | alias | `reset` | `command reset   && [ -f /home/deathbeam/.config/tinted-theming/base16_shell_theme ]   && . /home/deathbeam/.config/tinted-theming/base16_shell_theme`
 | alias | `run-help` | `man`
+| alias | `sqa` | `slopq attach`
 | alias | `vim` | `nvim`
 | alias | `vimdiff` | `nvim -d`
 | alias | `vimf` | `nvimf`
 | alias | `viml` | `nviml`
 | alias | `which-command` | `whence`
-| alias | `why` | `witr`
 
 # Useful Commands
 ## yay

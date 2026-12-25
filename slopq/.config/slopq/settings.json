@@ -1,6 +1,18 @@
 {
-  "combos": {
+  "bash": {
+    "wrapper": [
+      "sandbox",
+      "--allow", "/home/deathbeam/git",
+      "--allow", "/home/deathbeam/git-work",
+      "--protect", "/home/deathbeam/git/dotfiles"
+    ]
+  },
+  "combo": {
     "cheap": [
+      "opencode-go/deepseek-v4.1-flash",
+      "mistral/mistral-5-flash"
+    ],
+    "balanced": [
       "opencode-go/deepseek-v4.1-flash",
       "mistral/mistral-5-flash"
     ],
