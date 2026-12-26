@@ -165,12 +165,19 @@ hl.bind("SUPER + SHIFT + z", hl.dsp.exec_cmd("qs ipc -c poe-leveling call leveli
 -- WORKSPACE RULES  --
 ----------------------
 
-hl.workspace_rule({ workspace = "special:cheatsheet", on_created_empty = "overlay -t \"Cheatsheet\" glow -w 0 --pager ~/git/dotfiles/CHEATSHEET.md" })
-hl.workspace_rule({ workspace = "special:btop",      on_created_empty = "overlay -t \"System\" btop" })
-hl.workspace_rule({ workspace = "special:discord",    on_created_empty = "vesktop" })
-hl.workspace_rule({ workspace = "special:youtubemusic", on_created_empty = "limusic-app" })
-hl.workspace_rule({ workspace = "special:kubernetes", on_created_empty = "overlay -t \"Kubernetes\" k9s" })
-hl.workspace_rule({ workspace = "special:docker",    on_created_empty = "overlay -t \"Docker\" lazydocker" })
+local WORKSPACE_ON_CREATED = {
+    ["special:cheatsheet"]   = "overlay -t \"Cheatsheet\" glow -w 0 --pager ~/git/dotfiles/CHEATSHEET.md",
+    ["special:btop"]         = "overlay -t \"System\" btop",
+    ["special:discord"]      = "vesktop",
+    ["special:youtubemusic"] = "limusic-app",
+    ["special:kubernetes"]   = "overlay -t \"Kubernetes\" k9s",
+    ["special:docker"]       = "overlay -t \"Docker\" lazydocker",
+}
+
+hl.on("workspace.created", function(ws)
+    local cmd = ws and ws.is_empty and WORKSPACE_ON_CREATED[ws.name]
+    if cmd then hl.exec_cmd(cmd) end
+end)
 
 --------------------
 -- SPECIAL KEYS  --
