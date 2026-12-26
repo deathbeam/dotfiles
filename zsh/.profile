@@ -38,6 +38,9 @@ export LC_ALL="en_US.UTF-8"
 export NODE_USE_SYSTEM_CA=1
 export NODE_USE_ENV_PROXY=1
 
+# Node performance improvements
+export NODE_COMPILE_CACHE=~/.cache/node-compile-cache
+
 # Use GPG agent for SSH
 # export SSH_AGENT_PID=""
 # export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR}/gnupg/S.gpg-agent.ssh"

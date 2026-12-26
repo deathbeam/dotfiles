@@ -10,11 +10,13 @@
   "combo": {
     "cheap": [
       "opencode-go/deepseek-v4.1-flash",
-      "mistral/mistral-5-flash"
+      "mistral/mistral-5-flash",
+      "inferhub/deepseek-v4.1-flash-1214"
     ],
     "balanced": [
       "opencode-go/deepseek-v4.1-flash",
-      "mistral/mistral-5-flash"
+      "mistral/mistral-5-flash",
+      "inferhub/deepseek-v4.1-flash-1214"
     ],
     "strong": [
       "anthropic/claude-opus-5-6",
@@ -22,6 +24,7 @@
     ]
   },
   "compaction": {
-    "model": "combo/cheap:high"
+    "model": "combo/cheap:high",
+    "threshold": 400000
   }
 }

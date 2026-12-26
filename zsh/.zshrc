@@ -96,12 +96,12 @@ alias piwr='piw --resume'
 # slopq
 alias sqa='slopq attach'
 function sqn {
-  id=$(slopq new --agent orchestrator) || return
-  [ $# -eq 0 ] || slopq send "$id" "$*" >/dev/null || return
+  local agent_name=${1:-orchestrator}
+  local id=$(slopq new --agent "$agent_name") || return
   slopq attach "$id"
 }
 function sqp {
-  slopq ls --active --cwd . | fzf --height='~40%' --layout='reverse-list' \
+  slopq ls --active --cwd . | fzf --height='~40%' --layout='reverse' \
     --bind 'enter:become(slopq attach {1})' \
     --bind 'ctrl-r:become(tuicr -w --stdout | slopq send {1})'
 }
